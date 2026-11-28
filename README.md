@@ -5,28 +5,29 @@
 [![reward](https://make.fun/badge/news-image-20261127/hmnk0311/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 THE FRIDAY GLOBE is a single-page newspaper drawn for **Friday
-27 November 2026**. This early edition was put together on Friday
-morning in Tokyo and carries **36 stories from 6 continents** on
-one 1024x1024 page, laid out so the date and the main headlines
-stay readable even when the page is shrunk to a thumbnail.
+27 November 2026**. This final edition was compiled on Saturday
+morning in Tokyo, once Friday had ended in every time zone, and
+carries **36 stories from 6 continents** on one 1024x1024 page,
+laid out so the date and the main headlines stay readable even
+when the page is shrunk to a thumbnail. It replaces an early
+edition submitted on Friday morning.
 
-The lead reports that EU leaders called off the second, Friday
-day of their Brussels budget summit after twelve hours of talks
-failed to settle the 2028-34 budget or a new loan for Ukraine,
-with the next attempt set for 17-18 December. A boxed second
-lead covers Ukraine's claim, first reported on Friday, that
-North Korea has halted its arms aid to Russia. A black strip
-across the page gathers the Gulf story: two Italian technicians
-killed in Kuwait, tankers burning near Hormuz, a refinery hit
-at Jazan and Brent crude above $96. Below it sit a small world
-map with numbered pins and 36 numbered briefs in three columns.
+The lead is the completed Brussels story: the EU summit ended
+on Friday with no deal on the 2028-34 budget or the EUR 45bn
+loan for Ukraine — but the day did settle the ECB succession,
+with Spain's Pablo Hernandez de Cos winning the race to succeed
+Christine Lagarde. A boxed second lead covers Friday's
+escalation at Hormuz, where another tanker struck a mine and
+the US said it had disabled a ship breaching its Iran blockade.
+A black strip carries Black Friday: Wall Street's shortened
+session capped its best week since 2025, and online sales
+reached $9.7bn by early evening. Below sit a small world map
+with numbered pins and 36 numbered briefs in three columns.
 Where a story rests on one side's account, the page says so.
 
 This repository is an entry in the make.fun bounty
 [Sum up 27 November's world news in one image](https://make.fun/bounty/news-image-20261127).
-A final edition, built once Friday's news is complete, may
-replace this early edition before the deadline; the last
-submission before the deadline is the one that counts.
+The last submission before the deadline is the one that counts.
 
 ## Run it
 
